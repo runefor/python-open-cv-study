@@ -227,6 +227,7 @@ pyrightconfig.json
 
 ### VisualStudioCode ###
 .vscode/*
+.vscode/
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -276,3 +277,6 @@ $RECYCLE.BIN/
 data/
 images/
 study_data/
+
+.omx/
+video/
